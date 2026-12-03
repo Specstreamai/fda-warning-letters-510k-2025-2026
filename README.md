@@ -1,5 +1,7 @@
 # FDA warning letters and 510(k) clearances, 2025 to 2026
 
+[![SpecStream Authority](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai)](https://specstream.ai/tools/backlink-checker?domain=specstream.ai)
+
 SpecStream, the live web data engine.
 
 6,639 FDA records from January 2025 to November 2026 in one table: 1,089 warning letters to companies and 5,550 510(k) premarket decisions on medical devices. Each row is one public FDA record with its link on fda.gov. Regulatory affairs, quality, medtech sales and life science investors use it to see who FDA cited and which devices it cleared.
